@@ -27,10 +27,6 @@ AI-powered system that analyzes customer service call transcripts to generate su
    ```bash
    # Streamlit (recommended)
    streamlit run streamlit_app.py
-   
-   # Or Flask
-   python app.py
-   ```
 
 ## Usage
 
@@ -59,13 +55,6 @@ Agent: I apologize. Let me fix this right away.
 - `sample_transcripts.txt` - Example data for testing
 - `transcript_analysis.csv` - Generated results
 
-## API (Flask version)
 
-```bash
-POST /api/analyze
-Content-Type: application/json
 
-{"transcript": "Agent: Hello... Customer: Hi..."}
-```
-
-Built with Python, Groq AI, Flask, and Streamlit.
+Built with Python, Groq AI and Streamlit.
